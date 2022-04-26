@@ -3,7 +3,7 @@ NFT’s are tokens like images, but they are unique to each other.
 
 They are bought and sold online, frequently with cryptocurrency, and they are generally encoded with the same underlying software as many cryptos.
 
-To implement an NFT in applications, (ERC 721 or ERC 20) but we follow ERC 20 standards are introduced by the Ethereum platform.
+To implement an NFT in applications, (ERC 721 or ERC 20) but we follow ERC 721 standards are introduced by the Ethereum platform.
 
 So, here we can see a standards called ERC 721. Which is represented as standard for representing ownership of NFT tokens. Because each token is unique and also contains functions like libraries which are needed to be implemented in our project.
 
