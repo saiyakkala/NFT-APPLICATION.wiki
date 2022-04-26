@@ -13,4 +13,8 @@ Step-4:- We need to import accounts from Ganache to Metamask as below.
 
 Step-5:- Now after we are ready with metamask and ganache accounts now we need to install truffle. SO we can install with the below command
 ![Screenshot (85)](https://user-images.githubusercontent.com/98515769/165372780-64acc6b9-1d87-4676-9c6e-ecc27b04b8e8.png)
+
+Step-6:- So in this step you can see whether truffle installed or not as below image.
+![image](https://user-images.githubusercontent.com/98515769/165373074-f598ebb5-c114-4baa-8b8d-72c5668dd96a.png)
+
 .
