@@ -1,4 +1,6 @@
 STep-1:- in CMD we need to create a directory as below
+
+
 ![image](https://user-images.githubusercontent.com/98515769/165374760-15ff7cb6-526e-4b89-a617-84a85a25a476.png)
 
 Step-2: After creating a directory we need to clone git repository into it as below.
