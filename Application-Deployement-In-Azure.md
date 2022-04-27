@@ -1,2 +1,25 @@
-Step-1:- We need to create an account in Microsoft Azure and we should login to it and later we 
-![Week-11 Progress report](https://user-images.githubusercontent.com/98515769/165441291-1643cbf0-ade5-4f1f-bb3b-4eac8b803332.png)
+Step-1:- We need to create an account in Microsoft Azure and we should login to it and later we need to create a resource for our project
+
+![Screenshot (86)](https://user-images.githubusercontent.com/98515769/165441327-13dffa66-245d-41b5-b447-983d78222dc9.png)
+
+Step-2:- We need to select Blockchain from resources 
+![Screenshot (87)](https://user-images.githubusercontent.com/98515769/165441445-8859111a-f2e8-4d71-8674-c7e843dd414b.png)
+
+Step-3:- We need to select Azure Block chain work bench.
+![Screenshot (88)](https://user-images.githubusercontent.com/98515769/165441578-f816212f-83d9-42a0-a955-8b22450f3dfb.png)
+
+Step-4:- We need to give details for our resources as below.
+![Screenshot (88)](https://user-images.githubusercontent.com/98515769/165441658-85894be5-c5c8-44d7-a22a-8ec068927797.png)
+
+Step-5:-We need to give EndPoint and size for our resources as below.
+![Screenshot (91)](https://user-images.githubusercontent.com/98515769/165441704-c751d1e8-5384-4d73-abc2-3fdcbccecc17.png)
+
+Step-6:-If validations are satisfied as per conditions then it will show Validation passed as below.
+![Screenshot (95)](https://user-images.githubusercontent.com/98515769/165441818-cc0f77ab-9815-44eb-a68e-ea18b3797222.png)
+
+Step-7:- Later all it will show the summary of our credentials as below.
+![Screenshot (96)](https://user-images.githubusercontent.com/98515769/165441900-3446ce1f-c484-4a3b-82d1-c77160bbd318.png)
+
+
+
+
