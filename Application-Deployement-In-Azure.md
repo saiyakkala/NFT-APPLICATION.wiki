@@ -9,7 +9,7 @@ Step-3:- We need to select Azure Block chain work bench.
 ![Screenshot (88)](https://user-images.githubusercontent.com/98515769/165441578-f816212f-83d9-42a0-a955-8b22450f3dfb.png)
 
 Step-4:- We need to give details for our resources as below.
-![Screenshot (88)](https://user-images.githubusercontent.com/98515769/165441658-85894be5-c5c8-44d7-a22a-8ec068927797.png)
+![Screenshot (90)](https://user-images.githubusercontent.com/98515769/165441987-a5c39eff-7753-4092-ac88-da5402dba507.png)
 
 Step-5:-We need to give EndPoint and size for our resources as below.
 ![Screenshot (91)](https://user-images.githubusercontent.com/98515769/165441704-c751d1e8-5384-4d73-abc2-3fdcbccecc17.png)
