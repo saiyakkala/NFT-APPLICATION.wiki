@@ -28,10 +28,12 @@ Step-9:-Setup Azure AD Configuration deployment using cloud shell.
 
 
 Step-10:-Created a contract to make transactions, admin can view contact details such as status and transaction history.
-[52bc3a73878a4d0fbe572049d3c2578e(https://userimages.githubusercontent.com/98515769/165681274-3d0b3567-e022-47fc-ba78-ac02948eaed0.jpg)
-![5ea134fd-97b2-4bc6-961f-4bb3b080ec0a](https://user-images.githubusercontent.com/98515769/165681337-03289c07-224a-4959-be04-e84703498f4e.jpg)
+![WhatsApp Image 2022-04-27 at 10 14 52 PM](https://user-images.githubusercontent.com/98515769/165681616-6ff24e2b-3818-432f-b81d-cdf9d23b9ee9.jpeg)
+![WhatsApp Image 2022-04-27 at 10 14 59 PM](https://user-images.githubusercontent.com/98515769/165681640-a2d596cc-c79f-4a5a-beb2-da30a72d284f.jpeg)
 
-Final step:-Added members to the nodes with fake crypto, so that members can mint the color tokens using fake crypt
+
+
+Final step:-Added members to the nodes with fake crypto, so that members can mint the color tokens using fake crypto
 ![dc38cd97-279b-43ed-9bf6-977a7717e579](https://user-images.githubusercontent.com/98515769/165681372-040c7057-6bdd-4b7d-b84f-a2e0589f9fb2.jpg)
 ocurrency.
 
