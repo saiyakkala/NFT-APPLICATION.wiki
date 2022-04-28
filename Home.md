@@ -13,4 +13,4 @@ Sumanth - op9544
 
 [PROJECT DEMONSTARTION VIDEO](https://www.youtube.com/watch?v=JtyPTNyKNkI)
 
-[PROJECT PRESENTATION](https://sumanthgollapudi.github.io/NFT/block%20chain%20Technology.html)
+[PROJECT PRESENTATION](https://sumanthgollapudi.github.io/NFT/workflow.html)
