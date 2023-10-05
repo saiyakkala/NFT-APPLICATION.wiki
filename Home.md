@@ -1,8 +1,7 @@
 Welcome to the NFT-APPLICATION.
 
-Group 8:
 
-Kishan- ir8803
+Contributers : Kishan Byrosu, Sai
 
 
 [PROJECT DEMONSTARTION VIDEO](https://www.youtube.com/watch?v=JtyPTNyKNkI)
